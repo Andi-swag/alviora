@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Altiora Studio — Provably-fair game mechanics for regulated operators</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <a href="index.html" class="logo"><span class="dot"></span>ALTIORA STUDIO</a>
+      <div class="navlinks">
+        <a href="index.html" class="active">Home</a>
+        <a href="product.html">Product</a>
+        <a href="verify.html">Verify</a>
+        <a href="roadmap.html">Roadmap</a>
+        <a href="about.html">About</a>
+      </div>
+      <a href="contact.html" class="nav-cta">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-grid"></div>
+  <div class="wrap">
+    <div class="eyebrow"><span class="bar"></span>B2B GAME STUDIO — PROVABLY-FAIR MECHANICS</div>
+    <h1>Casino games that <em>prove</em><br>their own fairness.</h1>
+    <p class="hero-sub">Altiora Studio builds proprietary crash-format and provably-fair game mechanics, engineered for certification and licensing to regulated operators across multiple jurisdictions.</p>
+    <div class="hero-ctas">
+      <a href="contact.html" class="btn btn-primary">Contact us <i>→</i></a>
+      <a href="product.html" class="btn btn-ghost">See the product</a>
+    </div>
+
+    <div class="hash-panel">
+      <div class="hash-row">
+        <span>SERVER SEED HASH — ROUND #48213</span>
+        <span class="live">VERIFIABLE</span>
+      </div>
+      <div class="hash-value" id="hashval">4f9a2e1c8b7d3f0a6e5c1b9d2a7f4e8c<span class="cursor"></span></div>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">WHY ALTIORA</div>
+      <h2>Built from the operator's side of the table.</h2>
+    </div>
+    <div class="stack-list">
+      <div class="stack-item">
+        <div class="stack-tag">OPERATOR EXPERIENCE</div>
+        <div>
+          <h4>We know what actually moves GGR</h4>
+          <p>Our founder ran operations at 1win, one of the industry's largest operators — product decisions here are shaped by what drives retention and revenue in a live casino catalogue, not by what's technically interesting to build.</p>
+        </div>
+      </div>
+      <div class="stack-item">
+        <div class="stack-tag">GAME MECHANIC</div>
+        <div>
+          <h4>A structural variation on the crash format</h4>
+          <p>Our flagship title is not a re-skin. It's built on a distinct structural approach to multiplier logic and round dynamics — details held for NDA, but the differentiation is real and defensible.</p>
+        </div>
+      </div>
+      <div class="stack-item">
+        <div class="stack-tag">CERTIFICATION-READY</div>
+        <div>
+          <h4>Provably-fair by design, not bolted on</h4>
+          <p>The fairness engine is built to pass independent lab audit (GLI, iTech Labs, BMM) from day one — seed generation, hash commitment, and verifiable randomness are core architecture, not an afterthought.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">TRY IT LIVE</div>
+      <h2>Don't take our word for it.</h2>
+      <p class="section-sub">Every round our engine plays can be independently recomputed and verified by anyone — no trust required.</p>
+    </div>
+    <div class="cta-box" style="padding:40px 48px;">
+      <div>
+        <h3 style="margin-bottom:8px;">Run a live fairness check</h3>
+        <p class="section-sub" style="margin-top:4px;">Open the verifier, play a round against our API, and confirm the result yourself.</p>
+      </div>
+      <a href="verify.html" class="btn btn-primary">Open verifier <i>→</i></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta-final">
+  <div class="wrap">
+    <div class="cta-box">
+      <div>
+        <h2>Let's talk.</h2>
+        <p class="section-sub">Operators, aggregators, and investors — reach out to review the flagship title, certification roadmap, or partnership terms.</p>
+      </div>
+      <a href="contact.html" class="btn btn-primary">Contact us <i>→</i></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-row">
+      <span>ALTIORA STUDIO — B2B PROVABLY-FAIR GAME MECHANICS</span>
+      <div class="foot-links">
+        <a href="product.html">Product</a>
+        <a href="verify.html">Verify</a>
+        <a href="roadmap.html">Roadmap</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const chars = '0123456789abcdef';
+  const el = document.getElementById('hashval');
+  function randomHash(len){
+    let s = '';
+    for(let i=0;i<len;i++) s += chars[Math.floor(Math.random()*chars.length)];
+    return s;
+  }
+  if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    setInterval(() => {
+      el.innerHTML = randomHash(32) + '<span class="cursor"></span>';
+    }, 2200);
+  }
+</script>
+
+</body>
+</html>
